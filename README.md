@@ -1,4 +1,3 @@
-```markdown
 # SpecDeck
 
 SpecDeck is a full-stack vehicle specification comparison application with an integrated, JWT-protected Admin CMS. It is built for browsing and comparing structured technical specifications across a 100-vehicle catalog while allowing administrators to manage vehicle records directly in MongoDB Atlas.
